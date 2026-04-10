@@ -1,0 +1,224 @@
+{
+  "runId": "run-1775718453979",
+  "timestamp": "2026-04-09T07:07:33.979Z",
+  "tests": {
+    "[chromium] Orange.HRM_Updateuser.spec.js::test update user @sanity": {
+      "testId": "[chromium] Orange.HRM_Updateuser.spec.js::test update user @sanity",
+      "title": "test update user @sanity",
+      "file": "Orange.HRM_Updateuser.spec.js",
+      "status": "timedOut",
+      "duration": 32854,
+      "retry": 0,
+      "error": "Test timeout of 30000ms exceeded.",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 294,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 24,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 263,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2844,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByPlaceholder('Username')",
+          "duration": 467,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByPlaceholder('Username')",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByPlaceholder('Password')",
+          "duration": 128,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByPlaceholder('Password')",
+          "duration": 16,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 71,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Admin' })",
+          "duration": 3781,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: ' Add' })",
+          "duration": 1034,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('form i').first()",
+          "duration": 390,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('option', { name: 'Admin' }).getByText('Admin')",
+          "duration": 111,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('form i').nth(1)",
+          "duration": 87,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByText('Enabled')",
+          "duration": 81,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByPlaceholder('Type for hints...')",
+          "duration": 62,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"a\" getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 27,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 5021,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"ArrowDown\"",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"Enter\"",
+          "duration": 11,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Abhi860.6313815806399\" getByRole('textbox').nth(2)",
+          "duration": 22,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox').nth(3)",
+          "duration": 88,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin@123\" getByRole('textbox').nth(3)",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox').nth(4)",
+          "duration": 101,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin@123\" getByRole('textbox').nth(4)",
+          "duration": 19,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Save' })",
+          "duration": 104,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for selector locator('//i[@class=\\'oxd-icon bi-plus oxd-button-icon\\']')",
+          "duration": 5476,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('//div[normalize-space()=\\'Abhi860.6313815806399\\']/following-sibling::div//i[@class=\\'oxd-icon bi-pencil-fill\\']')",
+          "duration": 616,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=User Role-- Select --').locator('i')",
+          "duration": 1469,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('div[role=\"option\"]:has-text(\"ESS\")')",
+          "duration": 82,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 1027,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Save')",
+          "duration": 56,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for selector locator('//i[@class=\\'oxd-icon bi-plus oxd-button-icon\\']')",
+          "duration": 5130,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('//div[normalize-space()=\\'Abhi860.6313815806399\\']/following-sibling::div//i[@class=\\'oxd-icon bi-trash\\']')",
+          "duration": 81,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Yes, Delete' })",
+          "duration": 126,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('img', { name: 'profile picture' })",
+          "duration": 96,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 1972,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 127,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_TrainingLaxmi\\test-results\\Orange.HRM_Updateuser-test-update-user-sanity-chromium\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chromium] Orange.HRM_Updateuser.spec.js____test update user @sanity-trace-0.zip"
+        ],
+        "custom": [
+          {
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Playwright_TrainingLaxmi\\test-results\\Orange.HRM_Updateuser-test-update-user-sanity-chromium\\error-context.md"
+          }
+        ]
+      }
+    }
+  }
+}

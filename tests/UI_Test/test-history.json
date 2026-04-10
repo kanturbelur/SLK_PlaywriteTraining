@@ -1,0 +1,162 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717981815",
+      "timestamp": "2026-04-09T06:59:41.815Z"
+    },
+    {
+      "runId": "run-1775718453979",
+      "timestamp": "2026-04-09T07:07:33.979Z"
+    },
+    {
+      "runId": "run-1775721827949",
+      "timestamp": "2026-04-09T08:03:47.949Z"
+    },
+    {
+      "runId": "run-1775721853760",
+      "timestamp": "2026-04-09T08:04:13.760Z"
+    },
+    {
+      "runId": "run-1775722260704",
+      "timestamp": "2026-04-09T08:11:00.704Z"
+    },
+    {
+      "runId": "run-1775722283258",
+      "timestamp": "2026-04-09T08:11:23.258Z"
+    }
+  ],
+  "tests": {
+    "[chromium] Orange.HRM_Using Browser.spec.js::Create User and Verify Changes": [
+      {
+        "passed": true,
+        "duration": 16949,
+        "timestamp": "2026-04-09T07:00:29.056Z",
+        "runId": "run-1775717981815",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange.HRM_Using Browser.spec.js::Update User and Verify Changes": [
+      {
+        "passed": true,
+        "duration": 15637,
+        "timestamp": "2026-04-09T07:00:29.056Z",
+        "runId": "run-1775717981815",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange.HRM_Using Browser.spec.js::Delete User and Verify Deletion": [
+      {
+        "passed": true,
+        "duration": 366,
+        "timestamp": "2026-04-09T07:00:29.056Z",
+        "runId": "run-1775717981815",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange.HRM_Updateuser.spec.js::test update user @sanity": [
+      {
+        "passed": false,
+        "duration": 32854,
+        "timestamp": "2026-04-09T07:08:10.163Z",
+        "runId": "run-1775718453979",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] Weborder.spec.js::test": [
+      {
+        "passed": false,
+        "duration": 40453,
+        "timestamp": "2026-04-09T08:04:57.112Z",
+        "runId": "run-1775721853760",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717981815",
+      "timestamp": "2026-04-09T06:59:41.815Z",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 47241,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775718453979",
+      "timestamp": "2026-04-09T07:07:33.979Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 36183,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775721827949",
+      "timestamp": "2026-04-09T08:03:47.949Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 37,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775721853760",
+      "timestamp": "2026-04-09T08:04:13.760Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 43351,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775722260704",
+      "timestamp": "2026-04-09T08:11:00.704Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 37,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775722283258",
+      "timestamp": "2026-04-09T08:11:23.258Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 43,
+      "passRate": 0
+    }
+  ],
+  "runFiles": {
+    "run-1775717981815": "./history-runs/run-1775717981815.json",
+    "run-1775718453979": "./history-runs/run-1775718453979.json",
+    "run-1775721827949": "./history-runs/run-1775721827949.json",
+    "run-1775721853760": "./history-runs/run-1775721853760.json",
+    "run-1775722260704": "./history-runs/run-1775722260704.json",
+    "run-1775722283258": "./history-runs/run-1775722283258.json"
+  }
+}

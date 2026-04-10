@@ -1,0 +1,27 @@
+[
+    {
+        "uname":"AniTest@test.com",
+        "Password":"Dws@12345",
+        "Exp_Result":"Log out"
+    },
+    {
+        "uname":"AniTest@test23123.com",
+        "Password":"Dws@12345",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "uname":"AniTest@test.com",
+        "Password":"000",
+        "Exp_Result":"The credentials provided are incorrect"
+    },
+    {
+        "uname":"",
+        "Password":"admin123",
+        "Exp_Result":"No customer account found"
+    },
+    {
+        "uname":"AniTest@test.com",
+        "Password":"",
+        "Exp_Result":"The credentials provided are incorrect"
+    }
+]

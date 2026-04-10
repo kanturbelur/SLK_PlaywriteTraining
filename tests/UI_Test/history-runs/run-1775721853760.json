@@ -1,0 +1,89 @@
+{
+  "runId": "run-1775721853760",
+  "timestamp": "2026-04-09T08:04:13.760Z",
+  "tests": {
+    "[chrome] Weborder.spec.js::test": {
+      "testId": "[chrome] Weborder.spec.js::test",
+      "title": "test",
+      "file": "Weborder.spec.js",
+      "status": "timedOut",
+      "duration": 40453,
+      "retry": 0,
+      "error": "Test timeout of 30000ms exceeded.",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 326,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 37,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 281,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/samples/TestComplete11/WebOrders/Login.aspx?ReturnUrl=%2fsamples%2fTestComplete11%2fWebOrders%2fDefault.aspx\"",
+          "duration": 1370,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Tester\" getByRole('textbox', { name: 'Username:' })",
+          "duration": 59,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"Tab\" getByRole('textbox', { name: 'Username:' })",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"test\" getByRole('textbox', { name: 'Password:' })",
+          "duration": 22,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 35369,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Navigate to \"/samples/TestComplete11/WebOrders/Default.aspx\"",
+          "duration": 471,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'View all products' })",
+          "duration": 550,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 2254,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_TrainingLaxmi\\test-results\\Weborder-test-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] Weborder.spec.js____test-trace-0.zip"
+        ],
+        "custom": [
+          {
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Playwright_TrainingLaxmi\\test-results\\Weborder-test-chrome\\error-context.md"
+          }
+        ]
+      }
+    }
+  }
+}
